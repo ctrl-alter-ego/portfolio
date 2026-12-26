@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -8,431 +8,293 @@
   <title>Ady H - Software Engineer | Portfolio</title>
   <meta name="description" content="A seasoned 'T-shaped' technical leader with over 14 years of customer-facing experience, currently working as a software engineer with strong attention to detail, and proven ability to convert designs to functional software. A very effective learner with a technical mind. Also, a proven talent for improving and automating processes. Expertise in Product Management, UX, & QA.">
   <link rel="icon" href="/a64.png" type="image/png">
-  <link href="./src/output.css" rel="stylesheet">
+
+  <!-- Set the theme before first paint so dark mode visitors don't see a white flash -->
+  <script>
+    (() => {
+      let theme;
+      try {
+        theme = localStorage.getItem('theme');
+      } catch {
+        // Storage can be blocked; fall back to the OS preference
+      }
+      theme ??= matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+    })();
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="./src/index.css" rel="stylesheet">
+  <script type="module" src="./src/main.jsx"></script>
+
   <!--This site is using icons from !Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="29327554-9c77-4748-a3e2-35b07ea0649a"></script>
   <!-- Start of HubSpot Embed Code -->
-  <script type="text/javascript" id="hs-script-loader" async defer src="//js-eu1.hs-scripts.com/146835078.js"></script>
-<!-- End of HubSpot Embed Code -->
+  <script id="hs-script-loader" async src="https://js-eu1.hs-scripts.com/146835078.js"></script>
+  <!-- End of HubSpot Embed Code -->
   <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      document.querySelectorAll('.video-container video').forEach(video => {
-        video.addEventListener('mouseover', function() {
-          video.play();
-        });
-        video.addEventListener('mouseout', function() {
-          video.pause();
-          video.currentTime = 0;
-        });
-      });
-
-      document.querySelectorAll('.video-container').forEach(container => {
-        container.addEventListener('click', function() {
-          const video = container.querySelector('video');
-          if (video.requestFullscreen) {
-            video.requestFullscreen();
-          } else if (video.mozRequestFullScreen) { /* Firefox */
-            video.mozRequestFullScreen();
-          } else if (video.webkitRequestFullscreen) { /* Chrome, Safari & Opera */
-            video.webkitRequestFullscreen();
-          } else if (video.msRequestFullscreen) { /* IE/Edge */
-            video.msRequestFullscreen();
-          }
-        });
-      });
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init push capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+      posthog.init('phc_d5dBkGxEFA6HURQ0utCHMiTeRDOOgn9VzXuhMPTXpMZ', {
+      api_host: 'https://eu.i.posthog.com',
+      person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
     });
-
-    document.addEventListener("DOMContentLoaded", function() {
-    const progresses = document.querySelectorAll(".progress");
-
-      progresses.forEach(progress => {
-          const value = progress.getAttribute("data-progress");
-          progress.style.width = value;
-      });
-    });
-    </script>
-    <script>
-      !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init push capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-      posthog.init('phc_d5dBkGxEFA6HURQ0utCHMiTeRDOOgn9VzXuhMPTXpMZ',{api_host:'https://eu.i.posthog.com', person_profiles: 'identified_only' // or 'always' to create profiles for anonymous users as well
-          })
   </script>
 </head>
 <body class="bg-white text-gray dark:bg-black dark:text-white">
-  <nav class="flex flex-row flex-wrap justify-end items-center space-x-4 xl:w-3/5 w-screen mx-auto p-4">
-    <div class="logo"></div>
-    <a class="dark:bg-black dark:text-white text-gray" href="#about">About</a>
-    <a class="dark:bg-black dark:text-white text-gray" href="#skills">Skills</a>
-    <a class="dark:bg-black dark:text-white text-gray" href="#projects">Projects</a>
-    <a class="dark:bg-black dark:text-white text-gray" href="#contact">Contact</a>
-    <!-- dark mode button -->
-    <div id="button" class="cursor-pointer"></div>
-  </nav>
+  <!-- Shared icons, referenced below with <use> -->
+  <svg hidden>
+    <symbol id="icon-linkedin" viewBox="0 0 448 512"><path d="M100.3 448H7.4V148.9h92.9zM53.8 108.1C24.1 108.1 0 83.5 0 53.8a53.8 53.8 0 0 1 107.6 0c0 29.7-24.1 54.3-53.8 54.3zM447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol>
+    <symbol id="icon-zoom" viewBox="0 0 512 512"><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 512 512"><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32H320zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/></symbol>
+  </svg>
 
-  <div class="flex flex-col items-center xl:w-3/5 w-screen mx-auto space-y-20 p-4">
-    <section id="about" class="w-full flex flex-col justify-between md:flex-row gap-4 items-center">
+  <header class="w-full xl:w-3/5">
+    <nav class="flex flex-wrap items-center justify-end gap-x-4 p-4" aria-label="Main">
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#contact">Contact</a>
+      <!-- dark mode button, rendered by src/theme-button.jsx -->
+      <div id="button" class="size-5"></div>
+    </nav>
+  </header>
+
+  <main class="flex w-full flex-col items-center gap-20 p-4 xl:w-3/5">
+    <section id="about" class="flex w-full flex-col items-center justify-between gap-4 md:flex-row" aria-labelledby="about-heading">
       <div class="flex flex-col gap-4">
-        <h1 class="font-bold text-5xl xs:text-6xl sm:text-7xl md:text-8xl bg-gradient-to-br from-midblue to-lightblue bg-clip-text text-transparent">Hi, I'm Ady</h1>
-        <p class="flex-shrink">
-          <ul>
-            <li>14+ years in customer-facing roles, now working as a software engineer</li>
-            <li>Skilled at turning prototypes into functional software</li>
-            <li>Great at learning new things and problem solving technical challenges</li>
-            <li>Proven results in Process Improvement and automation</li>
-            <li>Experience in Product Management, UX, and QA</li>
-          </ul>
-        </p>
-        <div class="flex flex-row gap-4">
-            <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-              <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                <path d="M100.3 448H7.4V148.9h92.9zM53.8 108.1C24.1 108.1 0 83.5 0 53.8a53.8 53.8 0 0 1 107.6 0c0 29.7-24.1 54.3-53.8 54.3zM447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z"/>
-              </svg>
-            </a>
-            <a href="https://github.com/ctrl-alter-ego" target="_blank" rel="noopener noreferrer" title="GitHub">
-              <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
-                <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/>
-              </svg>
-            </a>
+        <h1 id="about-heading" class="bg-linear-to-br/srgb from-midblue to-lightblue bg-clip-text text-5xl font-bold text-transparent xs:text-6xl sm:text-7xl md:text-8xl">Hi, I'm Ady</h1>
+        <ul class="my-4">
+          <li>14+ years in customer-facing roles, now working as a software engineer</li>
+          <li>Skilled at turning prototypes into functional software</li>
+          <li>Great at learning new things and problem solving technical challenges</li>
+          <li>Proven results in Process Improvement and automation</li>
+          <li>Experience in Product Management, UX, and QA</li>
+        </ul>
+        <div class="flex gap-4">
+          <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
+            <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" viewBox="0 0 448 512" aria-hidden="true"><use href="#icon-linkedin" /></svg>
+          </a>
+          <a href="https://github.com/ctrl-alter-ego" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+            <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" viewBox="0 0 496 512" aria-hidden="true"><use href="#icon-github" /></svg>
+          </a>
         </div>
       </div>
-      <div class="flex max-w-60 mr-8">
-        <div class="img-shadow relative inline-block border-b border-gray border-opacity-20 dark:border-darkgray">
-          <img src="./src/assets/me.png" alt="Illustrated image of me" />
+      <div class="mr-8 flex max-w-60">
+        <div class="img-shadow relative inline-block border-b border-gray/20 dark:border-darkgray">
+          <img src="./src/assets/me.webp" alt="Illustrated image of me" width="720" height="720" fetchpriority="high">
         </div>
-      </div>  
+      </div>
     </section>
 
-    <section id="skills" class="w-full">
-      <h2 class="text-3xl mb-5">Skills</h2>
-      <p>With over 15 years of professional experience across multiple disclipines, there's a few too many to list here! Please see my <a href="https://www.linkedin.com/in/adyharold" target="_blank" title="Linkedin profile">Linkedin</a> profile for more.</p>
-      <br>
-      <div class="flex flex-none flex-wrap items-center gap-2">
+    <section id="skills" class="w-full" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="mb-5 text-3xl">Skills</h2>
+      <p class="mb-6">With over 15 years of professional experience across multiple disclipines, there's a few too many to list here! Please see my <a href="https://www.linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer" title="Linkedin profile">Linkedin</a> profile for more.</p>
+      <div class="flex flex-wrap items-center gap-2">
         <a class="flex flex-wrap gap-2" href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer">
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white 
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">HTML5</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">CSS3</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Tailwind CSS</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Material UI</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">JavaScript</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">React</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">TypeScript</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">PHP</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Figma</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Storybook</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">AWS</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Git</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">GitHub</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Atlassian</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">LaunchDarkly</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Google Suite</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Leadership</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Empathy</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Problem solving</button>
-            <!-- </a> -->
-          </div>
-          <div class="gradient-border rounded-full p-0.5 w-fit">
-            <!-- <a href="https://linkedin.com/in/adyharold" target="_blank" rel="noopener noreferrer"> -->
-              <button class="rounded-full border-transparent px-3 py-1.5 text-nowrap text-base font-medium dark:bg-black bg-white text-gray dark:text-white
-              cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none">Debugging</button>
-            <!-- </a> -->
-          </div>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">HTML5</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">CSS3</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Tailwind CSS</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Material UI</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">JavaScript</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">React</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">TypeScript</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">PHP</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Figma</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Storybook</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">AWS</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Git</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">GitHub</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Atlassian</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">LaunchDarkly</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Google Suite</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Leadership</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Empathy</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Problem solving</span>
+          </span>
+          <span class="gradient-border w-fit rounded-full p-0.5">
+            <span class="skill-pill">Debugging</span>
+          </span>
         </a>
       </div>
-      
-      <div class="flex flex-col flex-wrap mt-10">
-        <h3 class="text-2xl mb-5">Skills in progress</h3>
+
+      <div class="mt-10 flex flex-col">
+        <h3 class="mb-5 text-2xl">Skills in progress</h3>
         <p class="mb-5">I'm currently learning the following:</p>
-        <div class="skill mb-5">
-          <p>Tensorflow</p>
-          <div class="progress-bar w-full bg-lightgray rounded-md relative overflow-hidden h-7">
-            <div class="progress h-full w-0" data-progress="15%"></div>
+        <div class="mb-5">
+          <p id="skill-tensorflow">Tensorflow</p>
+          <div class="h-7 w-full overflow-hidden rounded-md bg-lightgray" role="meter" aria-labelledby="skill-tensorflow" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15">
+            <div class="progress" style="--progress: 15%"></div>
           </div>
         </div>
-        <!-- <div class="skill mb-5">
-          <p>.NET</p>
-          <div class="progress-bar w-full bg-lightgray rounded-md relative overflow-hidden h-7">
-            <div class="progress h-full w-0" data-progress="5%"></div>
+        <!-- <div class="mb-5">
+          <p id="skill-net">.NET</p>
+          <div class="h-7 w-full overflow-hidden rounded-md bg-lightgray" role="meter" aria-labelledby="skill-net" aria-valuemin="0" aria-valuemax="100" aria-valuenow="5">
+            <div class="progress" style="--progress: 5%"></div>
           </div>
         </div>
-        <div class="skill mb-5">
-          <p>Node.js</p>
-          <div class="progress-bar w-full bg-lightgray rounded-md relative overflow-hidden h-7">
-            <div class="progress h-full w-0" data-progress="20%"></div>
+        <div class="mb-5">
+          <p id="skill-nodejs">Node.js</p>
+          <div class="h-7 w-full overflow-hidden rounded-md bg-lightgray" role="meter" aria-labelledby="skill-nodejs" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20">
+            <div class="progress" style="--progress: 20%"></div>
           </div>
         </div>
-        <div class="skill mb-5">
-          <p>Next.js</p>
-          <div class="progress-bar w-full bg-lightgray rounded-md relative overflow-hidden h-7">
-            <div class="progress h-full w-0" data-progress="15%"></div>
+        <div class="mb-5">
+          <p id="skill-nextjs">Next.js</p>
+          <div class="h-7 w-full overflow-hidden rounded-md bg-lightgray" role="meter" aria-labelledby="skill-nextjs" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15">
+            <div class="progress" style="--progress: 15%"></div>
           </div>
         </div> -->
       </div>
     </section>
 
-    <section id="projects" class="w-full flex flex-col gap-8">
-      <h2 class="text-3xl">Projects</h2>
-      <div class="flex flex-col md:flex-row items-start gap-6 mb-10">
+    <section id="projects" class="flex w-full flex-col gap-8" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="text-3xl">Projects</h2>
+      <article class="mb-10 flex flex-col items-start gap-6 md:flex-row">
         <div class="video-container relative inline-block cursor-pointer">
-          <video class="rounded-lg" width="1200" height="450" preload="none" poster="./src/assets/acclaim-ideas-sm.png" loop muted>
+          <video class="rounded-lg" width="1200" height="613" preload="none" poster="./src/assets/acclaim-ideas-sm.webp" loop muted playsinline>
             <source src="./src/assets/acclaim-ideas.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
-          <svg class="fullscreen-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="50" height="50" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); cursor: pointer; fill: white;">
-            <path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/>
-          </svg>
+          <button class="absolute inset-0 cursor-pointer rounded-lg" type="button" aria-label="Play Acclaim Ideas video in full screen">
+            <svg class="overlay-icon" viewBox="0 0 512 512" width="50" height="50" aria-hidden="true"><use href="#icon-zoom" /></svg>
+          </button>
         </div>
-        <div class="inline-flex flex-col gap-3">
-          <h3 class="text-2xl">
-            Acclaim Ideas
-          </h3>
+        <div class="flex flex-col gap-3">
+          <h3 class="text-2xl">Acclaim Ideas</h3>
           <p>The focus of my full-time employment - Acclaim Ideas is an innovation management web app built in React with Typescript components. It uses a design system within Storybook 8, and is built from Figma wireframes.</p>
           <p class="text-xs">Due to commercial sensitivity, the repo cannot be shared, but proof of contributions can be provided on request.</p>
         </div>
-      </div>
+      </article>
 
-      <div class="flex flex-col md:flex-row gap-6 mb-10">
+      <article class="mb-10 flex flex-col gap-6 md:flex-row">
         <div class="image-container relative inline-block cursor-pointer">
           <a href="https://shouldihaveabbq.com" target="_blank" rel="noopener noreferrer">
-            <img src="./src/assets/bbq.png" alt="A weather website screenshot called 'Should I Have a BBQ?'" width="670" class="rounded-lg"/>
-            <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="50" height="50" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); cursor: pointer; fill: white;">
-              <path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32H320zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/>
-            </svg>
+            <img class="rounded-lg" src="./src/assets/bbq.webp" alt="A weather website screenshot called 'Should I Have a BBQ?'" width="670" height="342" loading="lazy" decoding="async">
+            <svg class="overlay-icon" viewBox="0 0 512 512" width="50" height="50" aria-hidden="true"><use href="#icon-external" /></svg>
           </a>
         </div>
-        <div class="inline-flex flex-col gap-3">
-          <h3 class="text-2xl">
-            Should I Have a BBQ?
-          </h3>
+        <div class="flex flex-col gap-3">
+          <h3 class="text-2xl">Should I Have a BBQ?</h3>
           <a href="https://shouldihaveabbq.com" target="_blank" rel="noopener noreferrer">shouldihaveabbq.com</a>
           <p>This simple project is built in React and consumes two APIs to give the user a fun way to get the weather in their area.</p>
-          <a href="https://github.com/ctrl-alter-ego/BBQ-2024" target="_blank" rel="noopener noreferrer" title="BBQ repo on GitHub">
-            <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
-              <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/>
-            </svg>
+          <a href="https://github.com/ctrl-alter-ego/BBQ-2024" target="_blank" rel="noopener noreferrer" title="BBQ repo on GitHub" aria-label="BBQ repo on GitHub">
+            <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" viewBox="0 0 496 512" aria-hidden="true"><use href="#icon-github" /></svg>
           </a>
         </div>
-      </div>
+      </article>
 
-      <div class="flex flex-col md:flex-row gap-6 mb-10">
+      <article class="mb-10 flex flex-col gap-6 md:flex-row">
         <div class="video-container relative inline-block cursor-pointer">
-          <video class="rounded-lg" width="1450" height="450" preload="none" poster="./src/assets/jot-ideas.png" loop muted>
+          <video class="rounded-lg" width="1450" height="960" preload="none" poster="./src/assets/jot-ideas.webp" loop muted playsinline>
             <source src="./src/assets/jot-ideas.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
-          <svg class="fullscreen-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="50" height="50" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); cursor: pointer; fill: white;">
-            <path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/>
-          </svg>
+          <button class="absolute inset-0 cursor-pointer rounded-lg" type="button" aria-label="Play Jot Ideas video in full screen">
+            <svg class="overlay-icon" viewBox="0 0 512 512" width="50" height="50" aria-hidden="true"><use href="#icon-zoom" /></svg>
+          </button>
         </div>
-        <div class="inline-flex flex-col gap-3">
-          <h3 class="text-2xl">
-            Jot Ideas Chrome Extension
-          </h3>
+        <div class="flex flex-col gap-3">
+          <h3 class="text-2xl">Jot Ideas Chrome Extension</h3>
           <p>A Chrome extension built in Javascript, HTML and CSS to provide a quick and simple way for users to add ideas to a list. Developed in my spare time whilst working as Head of Customer Success. The list can easily be exported/imported, sorted and edited.</p>
           <p class="text-xs">This project is no longer available in the Chrome Store, but proof of development can be provided on request.</p>
         </div>
-      </div>
+      </article>
 
-      <div class="flex flex-col md:flex-row gap-6 mb-10">
+      <article class="mb-10 flex flex-col gap-6 md:flex-row">
         <div class="image-container relative inline-block cursor-pointer">
           <a href="https://fastfolio.netlify.app" target="_blank" rel="noopener noreferrer" title="Fastfolio on Netlify">
-            <img src="./src/assets/fastfolio.png" alt="A website screenshot called 'fastfolio'" width="890" class="rounded-lg"/>
-            <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="50" height="50" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); cursor: pointer; fill: white;">
-              <path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32H320zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/>
-            </svg>
+            <img class="rounded-lg" src="./src/assets/fastfolio.webp" alt="A website screenshot called 'fastfolio'" width="890" height="457" loading="lazy" decoding="async">
+            <svg class="overlay-icon" viewBox="0 0 512 512" width="50" height="50" aria-hidden="true"><use href="#icon-external" /></svg>
           </a>
         </div>
-        <div class="inline-flex flex-col gap-3">
-          <h3 class="text-2xl">
-            Fastfol.io
-          </h3>
+        <div class="flex flex-col gap-3">
+          <h3 class="text-2xl">Fastfol.io</h3>
           <a href="https://fastfolio.netlify.app/" target="_blank" rel="noopener noreferrer">fastfol.io</a>
-          <p>A straight-forward marketing site for an unlaunched product built in JS, HTML, CSS. Based on the Play template from TailGrids: <a href="https://play-tailwind.tailgrids.com" target="_blank">play-tailwind.tailgrids.com</a></p>
-          <a href="https://github.com/ctrl-alter-ego/fastfolio" target="_blank" rel="noopener noreferrer" title="Fastfolio repo on GitHub">
-            <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
-              <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/>
-            </svg>
+          <p>A straight-forward marketing site for an unlaunched product built in JS, HTML, CSS. Based on the Play template from TailGrids: <a href="https://play-tailwind.tailgrids.com" target="_blank" rel="noopener noreferrer">play-tailwind.tailgrids.com</a></p>
+          <a href="https://github.com/ctrl-alter-ego/fastfolio" target="_blank" rel="noopener noreferrer" title="Fastfolio repo on GitHub" aria-label="Fastfolio repo on GitHub">
+            <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" viewBox="0 0 496 512" aria-hidden="true"><use href="#icon-github" /></svg>
           </a>
         </div>
-      </div>
+      </article>
 
-      <div class="flex flex-col md:flex-row gap-6">
+      <article class="flex flex-col gap-6 md:flex-row">
         <div class="image-container relative inline-block cursor-pointer">
           <a href="https://ai-generated-agency.netlify.app/" target="_blank" rel="noopener noreferrer">
-            <img src="./src/assets/ai-gen-agency.png" alt="A website made by AI" width="1000" class="rounded-lg"/>
-            <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="50" height="50" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); cursor: pointer; fill: white;">
-              <path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32H320zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/>
-            </svg>
+            <img class="rounded-lg" src="./src/assets/ai-gen-agency.webp" alt="A website made by AI" width="1000" height="564" loading="lazy" decoding="async">
+            <svg class="overlay-icon" viewBox="0 0 512 512" width="50" height="50" aria-hidden="true"><use href="#icon-external" /></svg>
           </a>
         </div>
-        <div class="inline-flex flex-col gap-3">
-          <h3 class="text-2xl">
-            AI-generated agency website
-          </h3>
+        <div class="flex flex-col gap-3">
+          <h3 class="text-2xl">AI-generated agency website</h3>
           <a href="https://ai-generated-agency.netlify.app/" target="_blank" rel="noopener noreferrer">ai-generated-agency.netlify.app</a>
           <p>An experiment to see if it's possible to build a website in 4 hours entirely with AI software. Copy, HTML and CSS are all provided by ChatGPT 3.5. Video generated by invideo AI.</p>
-          <a href="https://github.com/ctrl-alter-ego/AI-only-website" target="_blank" rel="noopener noreferrer" title="AI only website repo on GitHub">
-            <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
-              <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/>
-            </svg>
+          <a href="https://github.com/ctrl-alter-ego/AI-only-website" target="_blank" rel="noopener noreferrer" title="AI only website repo on GitHub" aria-label="AI only website repo on GitHub">
+            <svg class="size-6 fill-darkpurple hover:fill-midblue dark:fill-white" viewBox="0 0 496 512" aria-hidden="true"><use href="#icon-github" /></svg>
           </a>
         </div>
-      </div>
+      </article>
     </section>
 
-    <section id="contact" class="w-full py-5">
-      <h2 class="text-3xl">Contact</h2>
+    <section id="contact" class="w-full py-5" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="text-3xl">Contact</h2>
       <p>I'm always happy to chat - drop me a line below.</p>
       <div class="py-5">
         <form id="form" class="flex flex-col flex-wrap content-start items-stretch gap-4" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="918b5035-2fc0-44db-ad4f-5a3f9602cac9">
-          <div class="flex flex-row flex-wrap gap-2">
-            <input class="block w-full py-2 px-3 border-darkpurple border-solid border-2 rounded-md bg-white text-gray" title="Your name" type="text" name="name" placeholder="Your name*" autocomplete="name" required>
-            <input class="block w-full py-2 px-3 border-darkpurple border-solid border-2 rounded-md bg-white text-gray" title="Your email" type="email" name="email" placeholder="Your email*" autocomplete="email" required>
-            <textarea class="block w-full py-2 px-3 border-darkpurple border-solid border-2 rounded-md bg-white text-gray" title="Your message" name="message" placeholder="Message*" required></textarea>
-            <input class="block w-full py-2 px-3 border-darkpurple border-solid border-2 rounded-md bg-white text-gray" title="machine-only botcheck" type="checkbox" name="botcheck" class="hidden" style="display: none;">
+          <div class="flex flex-wrap gap-2">
+            <label class="sr-only" for="name">Your name</label>
+            <input class="form-field" id="name" type="text" name="name" placeholder="Your name*" autocomplete="name" required>
+            <label class="sr-only" for="email">Your email</label>
+            <input class="form-field" id="email" type="email" name="email" placeholder="Your email*" autocomplete="email" required>
+            <label class="sr-only" for="message">Your message</label>
+            <textarea class="form-field" id="message" name="message" placeholder="Message*" required></textarea>
+            <input type="checkbox" name="botcheck" title="machine-only botcheck" hidden>
           </div>
-          <div id="result"></div>      
-          <button class="rounded-lg gradient-border border-transparent px-3 py-2 text-base font-medium dark:bg-black text-white 
-          cursor-pointer hover:gradient-border transition-all ease-linear duration-2000 focus:outline-none"  type="submit">Send</button>
+          <div id="result" role="status"></div>
+          <button class="gradient-border cursor-pointer rounded-lg px-3 py-2 text-base font-medium text-white" type="submit">Send</button>
         </form>
       </div>
     </section>
-  </div>
-
-  <script type="module" src="./src/main.jsx"></script>
-  <script>
-    const form = document.getElementById('form');
-    const result = document.getElementById('result');
-
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      const formData = new FormData(form);
-      const object = Object.fromEntries(formData);
-      const json = JSON.stringify(object);
-      result.innerHTML = "Please wait..."
-
-      fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-        },
-        body: json
-      })
-      .then(async (response) => {
-        let json = await response.json();
-        if (response.status == 200) {
-            result.innerHTML = json.message;
-        } else {
-            console.log(response);
-            result.innerHTML = json.message;
-        }
-      })
-      .catch(error => {
-        console.log(error);
-        result.innerHTML = "Something went wrong!";
-      })
-      .then(function() {
-        form.reset();
-        setTimeout(() => {
-            result.style.display = "none";
-        }, 3000);
-      });
-    });
-</script>
+  </main>
 </body>
 </html>
